@@ -1,0 +1,693 @@
+*, *::before, *::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button, a, li {
+    cursor: pointer;
+}
+
+#container {
+    width: 1350px;
+    margin: 0 auto;
+}
+
+header .top {
+    background-color: #eaeaea;
+    padding: 10px 0 10px 0;
+}
+
+header .top #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .top #container p {
+    color: #9a9a9a;
+    text-transform: none;
+}
+
+header .top #container .socials {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .middle {
+    padding: 30px 0;
+}
+
+header .middle #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .middle #container .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .middle #container .logo svg {
+    width: 70px;
+    height: auto;
+}
+
+header .middle #container .logo .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+header .middle #container .logo .content h3 {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+header .middle #container .logo .content p {
+    color: red;
+}
+
+header .middle #container .contacts {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+header .middle #container .contacts img {
+    width: 50px;
+    height: auto;
+}
+
+header .middle #container .contacts .work-time, .email, .telephone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .middle #container .contacts .work-time div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .email div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .telephone div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .work-time div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .email div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .telephone div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .work-time div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .contacts .email div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .contacts .telephone div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .btn {
+    padding: 15px 20px;
+    border: none;
+    background-color: red;
+    border-radius: 7px;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+header nav {
+    background-color: #171717;
+    padding: 10px 0;
+}
+
+header nav #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav #container .search-btn, .avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: none;
+}
+
+header nav #container .search-btn, .avatar svg {
+    width: 40px;
+    height: 40px;
+}
+
+header nav #container ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+header nav #container ul li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+header nav #container ul li a:hover {
+    color: red;
+}
+
+header nav #container ul li a svg {
+    width: 22px;
+    height: 22px;
+}
+
+#hero {
+    padding: 120px 0;
+    background: 
+        linear-gradient(rgba(233, 233, 233, 0.6), rgba(233, 233, 233, 0.6)),
+        url("../img/hero-bgc.jpg") center/cover no-repeat;
+}
+
+#hero #container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+#hero #container h4 {
+    font-size: 28px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+#hero #container p {
+    text-transform: none;
+}
+
+#product-detail {
+    padding: 30px 0 50px 0;
+}
+
+#product-detail #container {
+    display: flex;
+    gap: 50px;
+}
+
+#product-detail #container .right {
+    width: 70%;
+}
+
+#product-detail #container .right .product {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+#product-detail #container .right .product .pr-image img {
+    width: 300px;
+    height: auto;
+}
+
+#product-detail #container .right .product .desc {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#product-detail #container .right .product .desc h4 {
+    font-size: 26px;
+    font-weight: 400;
+}
+
+#product-detail #container .right .product .desc .content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#product-detail #container .right .product .desc .content p {
+    text-transform: none;
+    font-size: 18px;
+}
+
+#product-detail #container .right .product .desc .content p span svg {
+    width: 20px;
+    height: 20px;
+}
+
+#product-detail #container .right .product .desc .btns {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#product-detail #container .right .product .desc .btns button {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 12px 20px;
+    border: none;
+    color: white;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#product-detail #container .right .product .desc .btns .buy {
+    background-color: green;
+}
+
+#product-detail #container .right .product .desc .btns .contact {
+    background-color: red;
+}
+
+#product-detail #container .right .product .desc .btns button svg {
+    width: 20px;
+    height: 20px;
+}
+
+#product-detail #container .right .tabs {
+    margin-top: 30px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+#product-detail #container .right .tabs button {
+    width: 49%;
+    border: none;
+    height: 50px;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 600;
+    flex: 1;
+    gap: 0;
+}
+
+#product-detail #container .right .tabs .desc {
+    position: relative;
+    background-color: red;
+}
+
+#product-detail #container .right .tabs .desc::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -49px;
+  width: 0;
+  height: 0;
+  border-top: 50px solid transparent;
+  border-left: 50px solid red;
+}
+
+#product-detail #container .right .tabs .payment {
+    background-color: #c8c8c8;
+}
+
+#product-detail #container .right .ps {
+    border: 1px solid #c8c8c8;
+    padding: 30px 15px 15px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+#product-detail #container .right .ps .title {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+#product-detail #container .right .ps p {
+    text-transform: none;
+}
+
+#product-detail #container .left {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#product-detail #container .left .top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#product-detail #container .left .top svg {
+    width: 55px;
+    height: 55px;
+}
+
+#product-detail #container .left .top .content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#product-detail #container .left .top .content span {
+    text-transform: uppercase;
+    color: red;
+    font-size: 14px;
+}
+
+#product-detail #container .left .top .content p {
+    text-transform: none;
+    font-size: 24px;
+}
+
+#product-detail #container .left .products {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#product-detail #container .left .products .pr {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid rgb(224, 224, 224);
+    padding: 5px;
+}
+
+#product-detail #container .left .products .pr img {
+    width: 100px;
+    height: auto;
+}
+
+#product-detail #container .left .products .pr .desc {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#product-detail #container .left .products .pr .desc h5 {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+#product-detail #container .left .products .pr .desc p {
+    text-transform: none;
+    font-size: 14px;
+    color: rgb(143, 143, 143);
+}
+
+#product-detail #container .left .products .pr .desc button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: fit-content;
+    padding: 6px 10px;
+    border: none;
+    background-color: green;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: white;
+    font-size: 10px;
+}
+
+#product-detail #container .left .products .pr .desc button svg {
+    width: 16px;
+    height: 16px;
+}
+
+#product-detail #container .left .bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#product-detail #container .left .bottom .card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #eaeaea;
+    padding: 10px 15px 10px 10px;
+    border-radius: 5px;
+}
+
+
+#product-detail #container .left .bottom .card .left {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 5px;
+}
+
+#product-detail #container .left .bottom .card .left svg {
+    width: 20px;
+    height: 20px;
+}
+
+#product-detail #container .left .bottom .card .left span {
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+#product-detail #container .left .bottom .card button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: transparent;
+}
+
+#product-detail #container .left .bottom .card button svg {
+    width: 20px;
+    height: 20px;
+}
+
+footer .top{
+    background-color: #171717;
+    padding: 40px 0;
+}
+
+footer .top #container {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+footer .top #container .logo-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 30%;
+}
+
+footer .top #container .logo-content .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+footer .top #container .logo-content .logo svg {
+    width: 70px;
+    height: auto;
+}
+
+footer .top #container .logo-content .logo .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+footer .top #container .logo-content .logo .content h3 {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 400;
+    color: #b9b9b9;
+}
+
+footer .top #container .logo-content .logo .content p {
+    color: #b9b9b9;
+    text-transform: none;
+}
+
+footer .top #container .logo-content p {
+    color: #b9b9b9;
+    text-transform: none;
+    font-size: 13px;
+}
+
+footer .top #container .svyaz {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .top #container .svyaz h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+footer .top #container .svyaz p {
+    color: #b9b9b9;
+    text-transform: none;
+    font-size: 13px;
+    line-height: 26px;
+}
+
+footer .top #container .svyaz button {
+    width: 100%;
+    padding: 14px 0;
+    border: none;
+    background-color: #0d0d0d;
+    border-radius: 5px;
+    color: #b9b9b9;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+footer .top #container .navigatsiya {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+footer .top #container .navigatsiya h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+footer .top #container .navigatsiya li a {
+    text-decoration: none;
+    font-size: 13px;
+    color: #b9b9b9;
+}
+
+footer .top #container .contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .top #container .contact h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+footer .top #container .contact p {
+    text-transform: none;
+    color: #b9b9b9;
+    font-size: 13px;
+}
+
+footer .top #container .contact ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer .top #container .contact ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+footer .top #container .contact ul li svg {
+    width: 22px;
+    height: 22px;
+}
+
+footer .top #container .contact ul li span {
+    color: #b9b9b9;
+    font-size: 12px;
+    text-transform: none;
+}
+
+footer .bottom {
+    background-color: #0d0d0d;
+    padding: 25px 0;
+    position: relative;
+}
+
+footer .bottom #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .bottom #container p {
+    color: #b9b9b9;
+    font-size: 14px;
+    text-transform: none;
+}
+
+footer .bottom #container p span {
+    color: white;
+    font-weight: 700;
+}
+
+footer .bottom .back-to-top {
+    position: absolute;
+    right: 25px;
+    top: 10px;
+    padding: 2px;
+    border: 2px solid white;
+    background-color: transparent;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

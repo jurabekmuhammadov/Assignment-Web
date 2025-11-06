@@ -1,0 +1,707 @@
+*, *::after, *::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button, a, li {
+    cursor: pointer;
+}
+
+#container {
+    width: 1350px;
+    margin: 0 auto;
+}
+
+header .top {
+    background-color: #eaeaea;
+    padding: 10px 0 10px 0;
+}
+
+header .top #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .top #container p {
+    color: #9a9a9a;
+    text-transform: none;
+}
+
+header .top #container .socials {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .middle {
+    padding: 30px 0;
+}
+
+header .middle #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .middle #container .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .middle #container .logo svg {
+    width: 70px;
+    height: auto;
+}
+
+header .middle #container .logo .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+header .middle #container .logo .content h3 {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+header .middle #container .logo .content p {
+    color: red;
+}
+
+header .middle #container .contacts {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+header .middle #container .contacts img {
+    width: 50px;
+    height: auto;
+}
+
+header .middle #container .contacts .work-time, .email, .telephone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .middle #container .contacts .work-time div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .email div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .telephone div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .work-time div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .email div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .telephone div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .work-time div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .contacts .email div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .contacts .telephone div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .btn {
+    padding: 15px 20px;
+    border: none;
+    background-color: red;
+    border-radius: 7px;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+header nav {
+    background-color: #171717;
+    padding: 10px 0;
+}
+
+header nav #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav #container .search-btn, .avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background-color: transparent;
+    border: none;
+}
+
+header nav #container .avatar span {
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+header nav #container .search-btn, .avatar svg {
+    width: 40px;
+    height: 40px;
+}
+
+header nav #container .search-btn, .avatar img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+header nav #container ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+header nav #container ul li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+header nav #container ul li a:hover {
+    color: red;
+}
+
+header nav #container ul li a svg {
+    width: 22px;
+    height: 22px;
+}
+
+#hero {
+    padding: 120px 0;
+    background: 
+        linear-gradient(rgba(233, 233, 233, 0.6), rgba(233, 233, 233, 0.6)),
+        url("../img/hero-bgc.jpg") center/cover no-repeat;
+}
+
+#hero #container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+#hero #container h4 {
+    font-size: 28px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+#hero #container p {
+    text-transform: none;
+}
+
+#main-inputs #container {
+    display: flex;
+    gap: 50px;
+    padding: 30px;
+    background-color: #eeeeee;
+}
+
+#main-inputs #container .right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 30%;
+}
+
+#main-inputs #container .right .avatar {
+    position: relative;
+}
+
+#main-inputs #container .right .avatar img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+}
+
+#main-inputs #container .right .avatar span {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: rgb(0, 171, 0);
+    border-radius: 50%;
+    bottom: 7px;
+    right: 25px;
+}
+
+#main-inputs #container .right .desc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#main-inputs #container .right .desc h5 {
+    font-weight: 500;
+    font-size: 20px;
+}
+
+#main-inputs #container .right .desc p {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    text-transform: none;
+}
+
+#main-inputs #container .right .desc p span {
+    font-weight: 700;
+}
+
+#main-inputs #container .right .desc p a {
+    text-decoration: none;
+    color: red;
+}
+
+
+#main-inputs #container .right .desc .about {
+    font-size: 14px;
+}
+
+#main-inputs #container .right .btns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#main-inputs #container .right .btns button {
+    border: none;
+    padding: 7px 15px;
+    color: white;
+    background-color: red;
+    font-weight: 700;
+    border-radius: 5px;
+}
+
+#main-inputs #container .left {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 70%;
+}
+
+#main-inputs #container .left .imya {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#main-inputs #container .left .imya label {
+    font-weight: 700;
+}
+
+#main-inputs #container .left .imya input {
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 3px;
+}
+
+#main-inputs #container .left .pochta {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#main-inputs #container .left .pochta .top {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#main-inputs #container .left .pochta .top label {
+    font-weight: 700;
+}
+
+#main-inputs #container .left .pochta .top input {
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 3px;
+}
+
+#main-inputs #container .left .address {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#main-inputs #container .left .address label {
+    font-weight: 700;
+}
+
+#main-inputs #container .left .address input {
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 3px;
+}
+
+#main-inputs #container .left .chas {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#main-inputs #container .left .chas label {
+    font-weight: 700;
+}
+
+#main-inputs #container .left .chas select {
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 3px;
+}
+
+#main-inputs #container .left .sparol {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#main-inputs #container .left .sparol label {
+    font-weight: 700;
+}
+
+#main-inputs #container .left .sparol input {
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 3px;
+}
+
+#main-inputs #container .left .nparol {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#main-inputs #container .left .nparol label {
+    font-weight: 700;
+}
+
+#main-inputs #container .left .nparol input {
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 3px;
+}
+
+#main-inputs #container .left .povparol {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#main-inputs #container .left .povparol label {
+    font-weight: 700;
+}
+
+#main-inputs #container .left .povparol input {
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 3px;
+}
+
+#main-inputs #container .left .profile {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#main-inputs #container .left .profile label {
+    font-weight: 700;
+}
+
+#main-inputs #container .left .profile div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#main-inputs #container .left .profile div button {
+    padding: 2px 5px;
+}
+
+#main-inputs #container .left .ispol {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#main-inputs #container .left .ispol input {
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 3px;
+}
+
+#main-inputs #container .left .about {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#main-inputs #container .left .about label {
+    font-weight: 700;
+}
+
+#main-inputs #container .left .about textarea {
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 3px;
+}
+
+#main-inputs #container .left .submit-btn {
+    border: none;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    border-radius: 5px;
+    margin-top: 20px;
+    width: 120px;
+}
+
+footer .top{
+    background-color: #171717;
+    padding: 40px 0;
+}
+
+footer .top #container {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+footer .top #container .logo-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 30%;
+}
+
+footer .top #container .logo-content .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+footer .top #container .logo-content .logo svg {
+    width: 70px;
+    height: auto;
+}
+
+footer .top #container .logo-content .logo .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+footer .top #container .logo-content .logo .content h3 {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 400;
+    color: #b9b9b9;
+}
+
+footer .top #container .logo-content .logo .content p {
+    color: #b9b9b9;
+    text-transform: none;
+}
+
+footer .top #container .logo-content p {
+    color: #b9b9b9;
+    text-transform: none;
+    font-size: 13px;
+}
+
+footer .top #container .svyaz {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .top #container .svyaz h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+footer .top #container .svyaz p {
+    color: #b9b9b9;
+    text-transform: none;
+    font-size: 13px;
+    line-height: 26px;
+}
+
+footer .top #container .svyaz button {
+    width: 100%;
+    padding: 14px 0;
+    border: none;
+    background-color: #0d0d0d;
+    border-radius: 5px;
+    color: #b9b9b9;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+footer .top #container .navigatsiya {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+footer .top #container .navigatsiya h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+footer .top #container .navigatsiya li a {
+    text-decoration: none;
+    font-size: 13px;
+    color: #b9b9b9;
+}
+
+footer .top #container .contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .top #container .contact h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+footer .top #container .contact p {
+    text-transform: none;
+    color: #b9b9b9;
+    font-size: 13px;
+}
+
+footer .top #container .contact ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer .top #container .contact ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+footer .top #container .contact ul li svg {
+    width: 22px;
+    height: 22px;
+}
+
+footer .top #container .contact ul li span {
+    color: #b9b9b9;
+    font-size: 12px;
+    text-transform: none;
+}
+
+footer .bottom {
+    background-color: #0d0d0d;
+    padding: 25px 0;
+    position: relative;
+}
+
+footer .bottom #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .bottom #container p {
+    color: #b9b9b9;
+    font-size: 14px;
+    text-transform: none;
+}
+
+footer .bottom #container p span {
+    color: white;
+    font-weight: 700;
+}
+
+footer .bottom .back-to-top {
+    position: absolute;
+    right: 25px;
+    top: 10px;
+    padding: 2px;
+    border: 2px solid white;
+    background-color: transparent;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,1135 @@
+*, *::after, *::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button, a, li {
+    cursor: pointer;
+}
+
+#container {
+    width: 1350px;
+    margin: 0 auto;
+}
+
+header .top {
+    background-color: #eaeaea;
+    padding: 10px 0 10px 0;
+}
+
+header .top #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .top #container p {
+    color: #9a9a9a;
+    text-transform: none;
+}
+
+header .top #container .socials {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .middle {
+    padding: 30px 0;
+}
+
+header .middle #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .middle #container .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .middle #container .logo svg {
+    width: 70px;
+    height: auto;
+}
+
+header .middle #container .logo .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+header .middle #container .logo .content h3 {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+header .middle #container .logo .content p {
+    color: red;
+}
+
+header .middle #container .contacts {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+header .middle #container .contacts img {
+    width: 50px;
+    height: auto;
+}
+
+header .middle #container .contacts .work-time, .email, .telephone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .middle #container .contacts .work-time div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .email div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .telephone div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .work-time div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .email div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .telephone div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .work-time div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .contacts .email div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .contacts .telephone div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .btn {
+    padding: 15px 20px;
+    border: none;
+    background-color: red;
+    border-radius: 7px;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+header nav {
+    background-color: #171717;
+    padding: 10px 0;
+}
+
+header nav #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav #container .search-btn, .avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: none;
+}
+
+header nav #container .search-btn, .avatar svg {
+    width: 40px;
+    height: 40px;
+}
+
+header nav #container ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+header nav #container ul li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+header nav #container ul li a:hover {
+    color: red;
+}
+
+header nav #container ul li a svg {
+    width: 22px;
+    height: 22px;
+}
+
+
+#hero {
+    padding: 120px 0;
+    background: 
+        linear-gradient(rgba(233, 233, 233, 0.6), rgba(233, 233, 233, 0.6)),
+        url("../img/hero-bgc.jpg") center/cover no-repeat;
+}
+
+#hero #container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+#hero #container h4 {
+    font-size: 28px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+#hero #container p {
+    text-transform: none;
+}
+
+#main-content {
+    padding: 30px 0 50px;
+}
+
+#main-content #container {
+    display: flex;
+    gap: 30px;
+}
+
+#main-content #container .left {
+    width: 70%;
+}
+
+#main-content #container .left .hero {
+    padding: 0 20px 30px 20px;
+    background-image: url("../img/page3-main.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    display: flex;
+    align-items: end;
+    position: relative;
+    border-radius: 2px;
+}
+
+#main-content #container .left .hero .date {
+    position: absolute;
+    top: 25px;
+    left: 0;
+}
+
+#main-content #container .left .hero .date span {
+    padding: 5px 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: red;
+    position: relative;
+}
+
+#main-content #container .left .hero .date span::after {
+  content: "";
+  position: absolute;
+  left: 118px;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-top: 27px solid transparent;
+  border-left: 25px solid red;
+}
+
+#main-content #container .left .hero h4 {
+    color: white;
+    font-size: 30px;
+}
+
+#main-content #container .left .desc {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#main-content #container .left .desc p {
+    text-transform: none;
+    line-height: 22px;
+}
+
+#main-content #container .left .desc h3 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+#main-content #container .left .comments {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#main-content #container .left .comments .like-view {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#main-content #container .left .comments .like-view .btns {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#main-content #container .left .comments .like-view .btns button {
+    border: none;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border-radius: 5px;
+    background-color: #eeeeee;
+    text-transform: uppercase;
+    box-shadow: 0 0 5px rgb(135, 135, 135);
+}
+
+#main-content #container .left .comments .like-view .btns button svg {
+    width: 20px;
+    height: 20px;
+}
+
+#main-content #container .left .comments .like-view .views {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#main-content #container .left .comments .like-view .views button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: none;
+    background-color: transparent;
+    font-weight: 700;
+    color: #9a9a9a;
+}
+
+#main-content #container .left .comments .like-view .views button svg {
+    width: 30px;
+    height: 30px;
+}
+
+#main-content #container .left .comments .like-view .views img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+#main-content #container .left .comments .input-comment .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#main-content #container .left .comments .input-comment .top .com {
+    border: none;
+    padding-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 18px;
+    background-color: transparent;
+    border-bottom: 2px solid black;
+}
+
+#main-content #container .left .comments .input-comment .top .com svg {
+    width: 20px;
+    height: 20px;
+}
+
+#main-content #container .left .comments .input-comment .top .set {
+    background-color: transparent;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#main-content #container .left .comments .input-comment .top .set svg {
+    width: 22px;
+    height: 22px;
+}
+
+#main-content #container .left .comments .input-comment .middle {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+#main-content #container .left .comments .input-comment .middle img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#main-content #container .left .comments .input-comment .middle input {
+    padding: 15px 10px;
+    border: 2px solid #dedede;
+    border-radius: 3px;
+    width: 100%;
+    font-size: 17px;
+}
+
+#main-content #container .left .comments .input-comment .middle .smile {
+    position: absolute;
+    right: 15px;
+    border: none;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#main-content #container .left .comments .input-comment .middle .smile svg {
+    width: 24px;
+    height: 24px;
+}
+
+#main-content #container .left .comments .input-comment .middle .file {
+    position: absolute;
+    right: 50px;
+    border: none;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#main-content #container .left .comments .input-comment .middle .file svg {
+    width: 24px;
+    height: 24px;
+}
+
+#main-content #container .left .comments .input-comment .bottom {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#main-content #container .left .comments .input-comment .bottom .hc {
+    display: flex;
+    align-items: center;
+}
+
+#main-content #container .left .comments .input-comment .bottom .hc button {
+    border: 2px solid #b1b1b1;
+    padding: 5px 8px;
+    font-size: 20px;
+}
+
+#main-content #container .left .comments .input-comment .bottom .hc .h {
+    color: #b1b1b1;
+    background-color: transparent;
+}
+
+#main-content #container .left .comments .input-comment .bottom .hc .c {
+    color: white;
+    background-color: #b1b1b1;
+}
+
+#main-content #container .left .comments .input-comment .bottom #right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#main-content #container .left .comments .input-comment .bottom #right button {
+    border: none;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#main-content #container .left .comments .input-comment .bottom #right button svg {
+    width: 30px;
+    height: 30px;
+}
+
+#main-content #container .right {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#main-content #container .right .top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#main-content #container .right .top svg {
+    width: 55px;
+    height: 55px;
+}
+
+#main-content #container .right .top .content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#main-content #container .right .top .content span {
+    text-transform: uppercase;
+    color: red;
+    font-size: 14px;
+}
+
+#main-content #container .right .top .content p {
+    text-transform: none;
+    font-size: 24px;
+}
+
+#main-content #container .right .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#main-content #container .right .cards .card {
+    display: flex;
+    gap: 10px;
+}
+
+#main-content #container .right .cards .card img {
+    width: 120px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+#main-content #container .right .cards .card .content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#main-content #container .right .cards .card .content h4 {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+#main-content #container .right .cards .card .content p {
+    text-transform: none;
+    color: #9a9a9a;
+}
+
+#main-content #container .right .selects {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#main-content #container .right .selects .uslugi {
+    display: flex;
+    flex-direction: column;
+}
+
+#main-content #container .right .selects .uslugi .head {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+    background-color: #eaeaea;
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #c6c6c6;
+}
+
+#main-content #container .right .selects .uslugi .head:hover {
+    background-color: black;
+    color: white;
+}
+
+#main-content #container .right .selects .uslugi .head:hover svg{
+    stroke: white;
+    fill: white;
+}
+
+#main-content #container .right .selects .uslugi .head svg {
+    width: 22px;
+    height: 22px;
+}
+
+#main-content #container .right .selects .uslugi .head span {
+    text-transform: uppercase;
+}
+
+#main-content #container .right .selects .uslugi .head button {
+    border: none;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 16px;
+}
+
+#main-content #container .right .selects .uslugi .head button svg {
+    width: 12px;
+    height: 12px;
+}
+
+#main-content #container .right .selects .uslugi .uslugi-btns {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #eaeaea;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    border-bottom: 1px solid #c6c6c6;
+}
+
+#main-content #container .right .selects .uslugi .uslugi-btns:hover {
+    background-color: black;
+    color: white;
+}
+
+#main-content #container .right .selects .uslugi .uslugi-btns:hover svg {
+    fill: white;
+}
+
+#main-content #container .right .selects .uslugi .uslugi-btns svg {
+    width: 22px;
+    height: 22px;
+}
+
+#main-content #container .right .selects .uslugi .uslugi-btns span {
+    font-size: 16px;
+}
+
+#main-content #container .right .selects .aksii {
+    display: flex;
+    flex-direction: column;
+}
+
+#main-content #container .right .selects .aksii .head {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+    background-color: #eaeaea;
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #c6c6c6;
+}
+
+#main-content #container .right .selects .aksii .head:hover {
+    background-color: black;
+    color: white;
+}
+
+#main-content #container .right .selects .aksii .head:hover svg {
+    stroke: white;
+}
+
+#main-content #container .right .selects .aksii .head svg {
+    width: 22px;
+    height: 22px;
+}
+
+#main-content #container .right .selects .aksii .head span {
+    text-transform: uppercase;
+}
+
+#main-content #container .right .selects .aksii .head button {
+    border: none;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 16px;
+}
+
+#main-content #container .right .selects .aksii .head button svg {
+    width: 12px;
+    height: 12px;
+}
+
+#main-content #container .right .selects .aksii .aksii-btns {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #eaeaea;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    border-bottom: 1px solid #c6c6c6;
+}
+
+#main-content #container .right .selects .aksii .aksii-btns:hover {
+    background-color: black;
+    color: white;
+}
+
+#main-content #container .right .selects .aksii .aksii-btns:hover svg {
+    fill: white;
+}
+
+#main-content #container .right .selects .aksii .aksii-btns svg {
+    width: 22px;
+    height: 22px;
+}
+
+#main-content #container .right .selects .aksii .aksii-btns span {
+    font-size: 16px;
+}
+
+#main-content #container .right .selects .zapchasti {
+    display: flex;
+    flex-direction: column;
+}
+
+#main-content #container .right .selects .zapchasti .head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    background-color: #eaeaea;
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #c6c6c6;
+}
+
+#main-content #container .right .selects .zapchasti .head:hover {
+    background-color: black;
+    color: white;
+}
+
+#main-content #container .right .selects .zapchasti .head:hover svg path {
+    fill: white;
+}
+
+#main-content #container .right .selects .zapchasti .head svg {
+    width: 18px;
+    height: 18px;
+}
+
+#main-content #container .right .selects .zapchasti .head span {
+    text-transform: uppercase;
+}
+
+#main-content #container .right .selects .zapchasti .head button {
+    border: none;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 16px;
+}
+
+#main-content #container .right .selects .zapchasti .head button svg {
+    width: 12px;
+    height: 12px;
+}
+
+#main-content #container .right .selects .zapchasti .zapchasti-btns {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #eaeaea;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    border-bottom: 1px solid #c6c6c6;
+}
+
+#main-content #container .right .selects .zapchasti .zapchasti-btns:hover {
+    background-color: black;
+    color: white;
+}
+
+#main-content #container .right .selects .zapchasti .zapchasti-btns:hover svg{
+    fill: white;
+}
+
+#main-content #container .right .selects .zapchasti .zapchasti-btns svg {
+    width: 22px;
+    height: 22px;
+}
+
+#main-content #container .right .selects .zapchasti .zapchasti-btns span {
+    font-size: 16px;
+}
+
+#main-content #container .right .selects .servis {
+    display: flex;
+    flex-direction: column;
+}
+
+#main-content #container .right .selects .servis .head {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+    background-color: #eaeaea;
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #c6c6c6;
+}
+
+#main-content #container .right .selects .servis .head:hover {
+    background-color: black;
+    color: white;
+}
+
+#main-content #container .right .selects .servis .head:hover svg {
+    fill: white;
+}
+
+#main-content #container .right .selects .servis .head svg {
+    width: 20px;
+    height: 20px;
+}
+
+#main-content #container .right .selects .servis .head span {
+    text-transform: uppercase;
+}
+
+#main-content #container .right .selects .servis .head button {
+    border: none;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 16px;
+}
+
+#main-content #container .right .selects .servis .head button svg {
+    width: 12px;
+    height: 12px;
+}
+
+#main-content #container .right .selects .razrabotki {
+    display: flex;
+    flex-direction: column;
+}
+
+#main-content #container .right .selects .razrabotki .head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    background-color: #eaeaea;
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #c6c6c6;
+}
+
+#main-content #container .right .selects .razrabotki .head:hover {
+    background-color: black;
+    color: white;
+}
+
+#main-content #container .right .selects .razrabotki .head:hover svg path {
+    fill: white;
+}
+
+#main-content #container .right .selects .razrabotki .head svg {
+    width: 18px;
+    height: 18px;
+}
+
+#main-content #container .right .selects .razrabotki .head span {
+    text-transform: uppercase;
+}
+
+#main-content #container .right .selects .razrabotki .head button {
+    border: none;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 16px;
+}
+
+#main-content #container .right .selects .razrabotki .head button svg {
+    width: 12px;
+    height: 12px;
+}
+
+#main-content #container .right .selects .razrabotki .razrabotki-btns {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #eaeaea;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    border-bottom: 1px solid #c6c6c6;
+}
+
+#main-content #container .right .selects .razrabotki .razrabotki-btns:hover {
+    background-color: black;
+    color: white;
+}
+
+#main-content #container .right .selects .razrabotki .razrabotki-btns:hover svg{
+    fill: white;
+}
+
+#main-content #container .right .selects .razrabotki .razrabotki-btns svg {
+    width: 22px;
+    height: 22px;
+}
+
+#main-content #container .right .selects .razrabotki .razrabotki-btns span {
+    font-size: 16px;
+}
+
+#main-content #container .right .ad img {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer .top{
+    background-color: #171717;
+    padding: 40px 0;
+}
+
+footer .top #container {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+footer .top #container .logo-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 30%;
+}
+
+footer .top #container .logo-content .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+footer .top #container .logo-content .logo svg {
+    width: 70px;
+    height: auto;
+}
+
+footer .top #container .logo-content .logo .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+footer .top #container .logo-content .logo .content h3 {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 400;
+    color: #b9b9b9;
+}
+
+footer .top #container .logo-content .logo .content p {
+    color: #b9b9b9;
+    text-transform: none;
+}
+
+footer .top #container .logo-content p {
+    color: #b9b9b9;
+    text-transform: none;
+    font-size: 13px;
+}
+
+footer .top #container .svyaz {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .top #container .svyaz h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+footer .top #container .svyaz p {
+    color: #b9b9b9;
+    text-transform: none;
+    font-size: 13px;
+    line-height: 26px;
+}
+
+footer .top #container .svyaz button {
+    width: 100%;
+    padding: 14px 0;
+    border: none;
+    background-color: #0d0d0d;
+    border-radius: 5px;
+    color: #b9b9b9;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+footer .top #container .navigatsiya {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+footer .top #container .navigatsiya h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+footer .top #container .navigatsiya li a {
+    text-decoration: none;
+    font-size: 13px;
+    color: #b9b9b9;
+}
+
+footer .top #container .contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .top #container .contact h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+footer .top #container .contact p {
+    text-transform: none;
+    color: #b9b9b9;
+    font-size: 13px;
+}
+
+footer .top #container .contact ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer .top #container .contact ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+footer .top #container .contact ul li svg {
+    width: 22px;
+    height: 22px;
+}
+
+footer .top #container .contact ul li span {
+    color: #b9b9b9;
+    font-size: 12px;
+    text-transform: none;
+}
+
+footer .bottom {
+    background-color: #0d0d0d;
+    padding: 25px 0;
+    position: relative;
+}
+
+footer .bottom #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .bottom #container p {
+    color: #b9b9b9;
+    font-size: 14px;
+    text-transform: none;
+}
+
+footer .bottom #container p span {
+    color: white;
+    font-weight: 700;
+}
+
+footer .bottom .back-to-top {
+    position: absolute;
+    right: 25px;
+    top: 10px;
+    padding: 2px;
+    border: 2px solid white;
+    background-color: transparent;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

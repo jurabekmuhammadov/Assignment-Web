@@ -1,0 +1,1091 @@
+*, *::before, *::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button, a, li {
+    cursor: pointer;
+}
+
+#container {
+    width: 1350px;
+    margin: 0 auto;
+}
+
+header .top {
+    background-color: #eaeaea;
+    padding: 10px 0 10px 0;
+}
+
+header .top #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .top #container p {
+    color: #9a9a9a;
+    text-transform: none;
+}
+
+header .top #container .socials {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .middle {
+    padding: 30px 0;
+}
+
+header .middle #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .middle #container .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .middle #container .logo svg {
+    width: 70px;
+    height: auto;
+}
+
+header .middle #container .logo .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+header .middle #container .logo .content h3 {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+header .middle #container .logo .content p {
+    color: red;
+}
+
+header .middle #container .contacts {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+header .middle #container .contacts img {
+    width: 50px;
+    height: auto;
+}
+
+header .middle #container .contacts .work-time, .email, .telephone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .middle #container .contacts .work-time div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .email div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .telephone div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+header .middle #container .contacts .work-time div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .email div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .telephone div h5, p {
+    text-transform: uppercase;
+}
+
+header .middle #container .contacts .work-time div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .contacts .email div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .contacts .telephone div p {
+    font-size: 14px;
+    color: red;
+}
+
+header .middle #container .btn {
+    padding: 15px 20px;
+    border: none;
+    background-color: red;
+    border-radius: 7px;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+header nav {
+    background-color: #171717;
+    padding: 10px 0;
+}
+
+header nav #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav #container .search-btn, .avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: none;
+}
+
+header nav #container .search-btn, .avatar svg {
+    width: 40px;
+    height: 40px;
+}
+
+header nav #container ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+header nav #container ul li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+header nav #container ul li a:hover {
+    color: red;
+}
+
+header nav #container ul li a svg {
+    width: 22px;
+    height: 22px;
+}
+
+#hero {
+    padding: 150px 0;
+    background-image: url("../img/page2-hero.jpg");
+    background-repeat: no-repeat;   
+    background-size: cover;          
+    background-position: center;    
+    position: relative;  
+}
+
+#hero .dots {
+    position: absolute;
+    bottom: 0;
+    right: 44%;
+    display: flex;
+    align-items: center;
+}
+
+#hero .dots button {
+    border: none;
+    background-color: transparent;
+}
+
+#hero .dots button svg {
+    width: 50px;
+    height: 50px;
+}
+
+#hero .dots button svg path:hover {
+    fill: rgb(174, 174, 174) ;
+}
+
+#hero .left-btn svg {
+    width: 50px;
+    height: 50px;
+}
+
+#hero .right-btn svg {
+    width: 50px;
+    height: 50px;
+}
+
+#hero .left-btn {
+    position: absolute;
+    left: 0;
+    top: 46%;
+    border: none;
+    background-color: transparent;
+}
+
+#hero .right-btn {
+    position: absolute;
+    right: 0;
+    top: 46%;
+    border: none;
+    background-color: transparent;
+}
+
+#hero #container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 35px;
+}
+
+#hero #container h1 {
+    color: white;
+    font-size: 40px;
+}
+
+#hero #container p {
+    color: white;
+    text-transform: none;
+    text-align: center;
+}
+
+#hero #container .btns {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#hero #container .btns button {
+    padding: 15px 20px;
+    font-weight: 700;
+    border-radius: 5px;
+    border: none;
+}
+
+#hero #container .btns .red-btn {
+    background-color: red;
+    color: white;
+}
+
+#hero #container .btns .white-btn {
+    background-color: #fff;
+    color: black;
+}
+
+#top-uslugi {
+    padding: 30px 0 50px;
+}
+
+#top-uslugi #container .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#top-uslugi #container .top .left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#top-uslugi #container .top .left svg {
+    width: 45px;
+    height: 45px;
+}
+
+#top-uslugi #container .top .left .content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+#top-uslugi #container .top .left .content span {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: red;
+}
+
+#top-uslugi #container .top .left .content h4 {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+#top-uslugi #container .top .right button {
+    border: none;
+    background-color: red;
+    padding: 7px 10px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+#top-uslugi #container .cards {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px;
+}
+
+#top-uslugi #container .cards .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+}
+
+#top-uslugi #container .cards .card .img-box {
+    background-image: url("../img/settings-icon.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 170px;
+    height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#top-uslugi #container .cards .card .img-box img {
+    width:110px;
+    height:110px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#top-uslugi #container .cards .card p {
+    text-transform: none;
+}
+
+#top-uslugi #container .cards .card button {
+    border: none;
+    background-color: red;
+    padding: 8px 8px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+#avto-servis {
+    background-image: url("../img/avto-salon-bg.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+#avto-servis .bgc {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    opacity: 0.7;
+    z-index: 1;
+}
+
+#avto-servis #container {
+    padding: 100px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+}
+
+#avto-servis #container h4 {
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+    z-index: 2;
+}
+
+#avto-servis #container p {
+    color: white;
+    text-transform: none;
+    line-height: 26px;
+    z-index: 2;
+}
+
+#popular-products {
+    padding: 30px 0px;
+}
+
+#popular-products  #container .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#popular-products #container .top .left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#popular-products #container .top .left svg {
+    width: 45px;
+    height: 45px;
+}
+
+#popular-products  #container .top .left .content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+#popular-products  #container .top .left .content span {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: red;
+}
+
+#popular-products  #container .top .left .content h4 {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+#popular-products  #container .top .right button {
+    border: none;
+    background-color: red;
+    padding: 7px 10px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+#popular-products  #container .product-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#popular-products  #container .product-cards .pr-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border: 2px solid rgb(217, 217, 217);
+    border-radius: 5px;
+    position: relative;
+    padding-top: 5px;
+}
+
+#popular-products  #container .product-cards .pr-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+#popular-products  #container .product-cards .pr-card span {
+    position: absolute;
+    background-color: red;
+    color: white;
+    padding: 5px 14px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    left: -2px;
+    top: 30px;
+}
+
+#popular-products  #container .product-cards .pr-card p {
+    padding: 0 10px;
+    text-align: center;
+    text-transform: none;
+    font-size: 18px;
+}
+
+#popular-products  #container .product-cards .pr-card button {
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    background-color: rgb(220, 220, 220);
+    color: #747474;
+    font-size: 18px;
+        
+}
+
+#news  #container .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#news #container .top .left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#news #container .top .left svg {
+    width: 45px;
+    height: 45px;
+}
+
+#news  #container .top .left .content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+#news  #container .top .left .content span {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: red;
+}
+
+#news  #container .top .left .content h4 {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+#news  #container .top .right button {
+    border: none;
+    background-color: red;
+    padding: 7px 10px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+#news  #container .cards {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+#news  #container .cards .news-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.423);
+}
+
+#news  #container .cards .news-card .card-img {
+    width: 100%;
+    height: 200px;
+    position: relative;
+}
+
+#news  #container .cards .news-card .card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#news  #container .cards .news-card .content {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#news  #container .cards .news-card .card-img .date {
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+}
+
+#news #container .cards .news-card .card-img .date span {
+    padding: 5px 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: red;
+    position: relative;
+}
+
+#news #container .cards .news-card .card-img .date span::after {
+  content: "";
+  position: absolute;
+  left: 118px;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-top: 26px solid transparent;
+  border-left: 25px solid red;
+}
+
+#news  #container .cards .news-card .content h3 {
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+#news  #container .cards .news-card .content p {
+    color: #9a9a9a;
+    text-transform: none;
+    line-height: 28px;
+}
+
+#vajnoe {
+    margin-top: 30px;
+    padding: 30px 0;
+    background-color: #eaeaea;
+}
+
+#vajnoe #container {
+    display: flex;
+    gap: 50px;
+}
+
+#vajnoe #container .left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 70%;
+}
+
+#vajnoe #container .left .top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 2px dashed rgb(201, 201, 201);
+}
+
+#vajnoe #container .left .top svg {
+    width: 45px;
+    height: 45px;
+}
+
+#vajnoe #container .left .top .content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+
+#vajnoe #container .left .top .content span {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: red;
+}
+
+#vajnoe #container .left .top .content h4 {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+#vajnoe #container .left .desc {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+#vajnoe #container .left .desc p {
+    text-transform: none;
+    color: #747474;
+    font-size: 16px;
+}
+
+#vajnoe #container .left .bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#vajnoe #container .left .bottom .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+#vajnoe #container .left .bottom .card svg {
+    width: 50px;
+    height: 50px;
+}
+
+#vajnoe #container .left .bottom .card span, p {
+    text-transform: none;
+    font-size: 18px;
+}
+
+#vajnoe #container .right {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#vajnoe #container .right .top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 2px dashed rgb(201, 201, 201);
+}
+
+#vajnoe #container .right .top svg {
+    width: 45px;
+    height: 45px;
+}
+
+#vajnoe #container .right .top .content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+
+#vajnoe #container .right .top .content span {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: red;
+}
+
+#vajnoe #container .right .top .content h4 {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+#vajnoe #container .right .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#vajnoe #container .right .cards .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 60px;
+    background-color: #fff;
+}
+
+#vajnoe #container .right .cards .card img {
+    position: absolute;
+    top: 20px;
+    left: -50px;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#vajnoe #container .right .cards .card h3 {
+    color: red;
+    font-weight: 600;
+}
+
+#vajnoe #container .right .cards .card p {
+    font-size: 16px;
+}
+
+#partners {
+    padding: 30px 0;
+}
+
+#partners #container .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#partners #container .top .left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#partners #container .top .left svg {
+    width: 45px;
+    height: 45px;
+}
+
+#partners #container .top .left .content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+#partners #container .top .left .content span {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: red;
+}
+
+#partners #container .top .left .content h4 {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+#partners #container .top .right button {
+    border: none;
+    background-color: red;
+    padding: 7px 10px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+#partners #container .bottom {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+}
+
+#partners #container .bottom .logos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+#partners #container .bottom .logos img {
+    height: 180px;
+    width: 180px;
+    object-fit: cover;
+}
+
+#partners #container .bottom .dots {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#partners #container .bottom .dots svg {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+#partners #container .bottom .dots svg:hover path {
+    fill: #5f5f5f;
+    stroke: #5f5f5f;
+}
+
+footer .top{
+    background-color: #171717;
+    padding: 40px 0;
+}
+
+footer .top #container {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+footer .top #container .logo-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 30%;
+}
+
+footer .top #container .logo-content .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+footer .top #container .logo-content .logo svg {
+    width: 70px;
+    height: auto;
+}
+
+footer .top #container .logo-content .logo .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+footer .top #container .logo-content .logo .content h3 {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 400;
+    color: #b9b9b9;
+}
+
+footer .top #container .logo-content .logo .content p {
+    color: #b9b9b9;
+    text-transform: none;
+}
+
+footer .top #container .logo-content p {
+    color: #b9b9b9;
+    text-transform: none;
+    font-size: 13px;
+}
+
+footer .top #container .svyaz {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .top #container .svyaz h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+footer .top #container .svyaz p {
+    color: #b9b9b9;
+    text-transform: none;
+    font-size: 13px;
+    line-height: 26px;
+}
+
+footer .top #container .svyaz button {
+    width: 100%;
+    padding: 14px 0;
+    border: none;
+    background-color: #0d0d0d;
+    border-radius: 5px;
+    color: #b9b9b9;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+footer .top #container .navigatsiya {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+footer .top #container .navigatsiya h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+footer .top #container .navigatsiya li a {
+    text-decoration: none;
+    font-size: 13px;
+    color: #b9b9b9;
+}
+
+footer .top #container .contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .top #container .contact h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+footer .top #container .contact p {
+    text-transform: none;
+    color: #b9b9b9;
+    font-size: 13px;
+}
+
+footer .top #container .contact ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer .top #container .contact ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+footer .top #container .contact ul li svg {
+    width: 22px;
+    height: 22px;
+}
+
+footer .top #container .contact ul li span {
+    color: #b9b9b9;
+    font-size: 12px;
+    text-transform: none;
+}
+
+footer .bottom {
+    background-color: #0d0d0d;
+    padding: 25px 0;
+    position: relative;
+}
+
+footer .bottom #container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .bottom #container p {
+    color: #b9b9b9;
+    font-size: 14px;
+    text-transform: none;
+}
+
+footer .bottom #container p span {
+    color: white;
+    font-weight: 700;
+}
+
+footer .bottom .back-to-top {
+    position: absolute;
+    right: 25px;
+    top: 10px;
+    padding: 2px;
+    border: 2px solid white;
+    background-color: transparent;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
